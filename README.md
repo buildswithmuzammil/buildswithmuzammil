@@ -43,10 +43,9 @@ I believe great products start with understanding real problems and building mea
 
 ### 🌐 Connect With Me
 
-- LinkedIn: [Your LinkedIn URL]
-- Instagram: [Your Instagram URL]
-- YouTube: [Your YouTube URL]
-- Portfolio: [Your Website URL]
+- LinkedIn: [linkedin.com/company/builds-with-muzammil]
+- YouTube: [youtube.com/@BuildsWithMuzammil]
+- Portfolio: [buildswithmuzammil.com]
 
 ---
 
